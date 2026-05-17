@@ -1,0 +1,295 @@
+{
+  "info": {
+    "_postman_id": "1ec5a56e-0f01-48b9-b99e-38a995d7decf",
+    "name": "SIT331 4.3D",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53181414",
+    "_collection_link": "https://go.postman.co/collection/53181414-1ec5a56e-0f01-48b9-b99e-38a995d7decf?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "RobotCommands tests",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET move commands",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands/move",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands",
+            "move"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST new command",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"SPIN\",\n  \"description\": \"Spin robot in place\",\n  \"isMoveCommand\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT update command",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"9\",\n  \"name\": \"SPIN\",\n  \"description\": \"Spin robot quickly\",\n  \"isMoveCommand\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands/9",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands",
+            "9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE command",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/robot-commands/9",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "robot-commands",
+            "9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET all maps",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/maps",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET square maps",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/maps/square",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps",
+            "square"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/maps/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST new map",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"VENUS\",\n  \"description\": \"Venus test map\",\n  \"columns\": 7,\n  \"rows\": 7\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5258/api/maps",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT update map",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"6\",\n  \"name\": \"VENUS\",\n  \"description\": \"Updated Venus test map\",\n  \"columns\": 8,\n  \"rows\": 8\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5258/api/maps/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete map",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5258/api/maps/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5258",
+          "path": [
+            "api",
+            "maps",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

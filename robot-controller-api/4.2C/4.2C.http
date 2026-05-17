@@ -1,0 +1,6 @@
+@_4._2C_HostAddress = http://localhost:5258
+
+GET {{_4._2C_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
