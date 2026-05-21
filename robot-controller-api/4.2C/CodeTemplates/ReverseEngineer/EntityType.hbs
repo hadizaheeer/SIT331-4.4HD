@@ -1,0 +1,18 @@
+{{> imports}}
+
+namespace {{namespace}};
+
+public class {{class}}
+{
+    public {{class}}()
+    {
+    }
+
+{{#each properties}}
+    public {{{property-type}}} {{{property-name}}} { get; set; }
+{{/each}}
+
+{{#each navigation-properties}}
+    public {{{property-type}}} {{{property-name}}} { get; set; }
+{{/each}}
+}

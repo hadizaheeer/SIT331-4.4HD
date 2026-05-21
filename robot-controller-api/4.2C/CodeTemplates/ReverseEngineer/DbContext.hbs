@@ -1,0 +1,35 @@
+{{> imports}}
+
+namespace {{namespace}};
+
+public class {{context-name}} : DbContext
+{
+    public {{context-name}}()
+    {
+    }
+
+    public {{context-name}}(DbContextOptions<{{context-name}}> options)
+        : base(options)
+    {
+    }
+
+{{#each dbsets}}
+    public virtual DbSet<{{type}}> {{property-name}} { get; set; }
+{{/each}}
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+{{#each entity-types}}
+        modelBuilder.Entity<{{class}}>(entity =>
+        {
+            entity.ToTable("{{table-name}}");
+        });
+
+{{/each}}
+        OnModelCreatingPartial(modelBuilder);
+    }
+
+    protected void OnModelCreatingPartial(ModelBuilder modelBuilder)
+    {
+    }
+}

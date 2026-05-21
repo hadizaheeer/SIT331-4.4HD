@@ -256,6 +256,7 @@
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/4.2C.csproj.CoreCompileInputs.cache
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/4.2C.MvcApplicationPartsAssemblyInfo.cs
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/4.2C.MvcApplicationPartsAssemblyInfo.cache
+/Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/4.2C.sourcelink.json
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/scopedcss/bundle/4.2C.styles.css
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/staticwebassets.build.json
 /Users/hadizaheer/Desktop/Computer Science/T1 2026/SIT331 (Secure Backend Services)/4.4HD/robot-controller-api/4.2C/obj/Debug/net9.0/staticwebassets.development.json
